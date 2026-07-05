@@ -1,0 +1,1 @@
+console.log("gapake ai nih bos");
